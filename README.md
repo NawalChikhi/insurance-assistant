@@ -1,7 +1,7 @@
 # Insurance Contract Assistant
 
 A REST API that answers questions about an insurance contract (PDF) and cites the page.
-
+![Demo](docs/demo.png)
 ## Tech stack
 Java 21, Spring Boot, Spring AI, Google Gemini
 

@@ -64,8 +64,9 @@ public class InsuranceController {
                 .collect(Collectors.joining("\n\n"));
 
         return chat.prompt()
-                .system("Réponds uniquement à partir du contexte fourni et cite la page. "
-                        + "Si la réponse n'y est pas, dis que tu ne sais pas.")
+                .system("Réponds uniquement à partir du contexte fourni et cite la page. \"\n" +
+                        "        + \"Si la réponse n'y est pas, dis que tu ne sais pas. \"\n" +
+                        "        + \"Réponds en 3 phrases maximum, sans Markdown.")
                 .user("Contexte :\n" + context + "\n\nQuestion : " + question)
                 .call()
                 .content();
